@@ -115,5 +115,5 @@ This project is intended for educational and defensive cybersecurity purposes. I
 ## Author
 
 **Cybersecurity and SOC Analyst Aspirant**
-
+> A practical SOC portfolio demonstrating Windows security log analysis, threat hunting, MITRE ATT&CK mapping, incident response playbooks and detection engineering.
 [GitHub Profile](https://github.com/bhanutejabatchu)
