@@ -68,6 +68,16 @@ The project includes playbooks for scenarios such as:
 - Identify potential false positives.
 - Develop detection tuning recommendations.
 
+## Quick Navigation
+
+- [Executive summary](EXECUTIVE-SUMMARY.md)
+- [Investigation methodology](METHODOLOGY.md)
+- [Final investigation report](reports/FINAL-REPORT.md)
+- [IOC research](IOC-RESEARCH.md)
+- [Detection tuning](DETECTION-TUNING.md)
+- [Correlation rules](correlations/CORRELATION-RULES.md)
+- [EVTX metadata notebook](EVTX_Metadata.ipynb)
+
 ## Repository Structure
 
 ```text
